@@ -1,0 +1,123 @@
+{
+ "doctype": "Workspace",
+ "name": "Smart Print",
+ "label": "Smart Print",
+ "title": "Smart Print",
+ "module": "Smart Print",
+ "public": 1,
+ "is_hidden": 0,
+ "icon": "printer",
+ "sequence_id": 32.0,
+ "content": "[{\"id\": \"h1\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Smart Print</b></span>\", \"col\": 12}}, {\"id\": \"s0\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Print Designer\", \"col\": 3}}, {\"id\": \"s1\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Print Templates\", \"col\": 3}}, {\"id\": \"s2\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Print Log\", \"col\": 3}}, {\"id\": \"s3\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Print Settings\", \"col\": 3}}, {\"id\": \"sp\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"c0\", \"type\": \"card\", \"data\": {\"card_name\": \"Smart Print\", \"col\": 4}}]",
+ "shortcuts": [
+  {
+   "label": "Print Designer",
+   "type": "Page",
+   "link_to": "smart-print-designer",
+   "color": "Blue"
+  },
+  {
+   "label": "Print Templates",
+   "type": "DocType",
+   "link_to": "Smart Print Template",
+   "color": "Green",
+   "doc_view": "List"
+  },
+  {
+   "label": "Print Log",
+   "type": "DocType",
+   "link_to": "Smart Print Log",
+   "color": "Grey",
+   "doc_view": "List"
+  },
+  {
+   "label": "Print Settings",
+   "type": "DocType",
+   "link_to": "Smart Print Settings",
+   "color": "Grey",
+   "doc_view": ""
+  }
+ ],
+ "links": [
+  {
+   "type": "Card Break",
+   "label": "Smart Print",
+   "hidden": 0,
+   "is_query_report": 0,
+   "link_count": 4,
+   "onboard": 0,
+   "link_type": "DocType",
+   "link_to": null
+  },
+  {
+   "type": "Link",
+   "label": "Print Designer",
+   "link_type": "Page",
+   "link_to": "smart-print-designer",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Smart Print Template",
+   "link_type": "DocType",
+   "link_to": "Smart Print Template",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Smart Print Log",
+   "link_type": "DocType",
+   "link_to": "Smart Print Log",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "only_for": ""
+  },
+  {
+   "type": "Link",
+   "label": "Smart Print Settings",
+   "link_type": "DocType",
+   "link_to": "Smart Print Settings",
+   "hidden": 0,
+   "is_query_report": 0,
+   "onboard": 0,
+   "link_count": 0,
+   "dependencies": "",
+   "only_for": ""
+  }
+ ],
+ "charts": [],
+ "number_cards": [],
+ "quick_lists": [],
+ "custom_blocks": [],
+ "roles": [
+  {
+   "role": "Print Designer"
+  },
+  {
+   "role": "System Manager"
+  }
+ ],
+ "creation": "2026-12-06 13:00:00.000000",
+ "modified": "2026-12-06 13:00:00.000000",
+ "modified_by": "Administrator",
+ "owner": "Administrator",
+ "docstatus": 0,
+ "idx": 0,
+ "extends_another_page": 0,
+ "for_user": "",
+ "parent_page": "",
+ "hide_custom": 0
+}

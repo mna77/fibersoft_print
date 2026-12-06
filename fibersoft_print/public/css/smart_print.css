@@ -1,0 +1,17 @@
+.fsp-dlg { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 14px; min-height: 70vh; }
+.fsp-side label { display: block; font-size: 11px; font-weight: 600; color: var(--text-muted, #64748b); margin: 10px 0 4px; }
+.fsp-side > label:first-child { margin-top: 0; }
+.fsp-tpls { display: flex; flex-direction: column; gap: 5px; max-height: 220px; overflow: auto; }
+.fsp-tpl { text-align: left; border: 1px solid var(--border-color, #e5e7eb); background: var(--card-bg, #fff); border-radius: 8px; padding: 6px 9px; cursor: pointer; }
+.fsp-tpl b { display: block; font-size: 12px; } .fsp-tpl small { color: var(--text-muted, #64748b); font-size: 10.5px; }
+.fsp-tpl.on { border-color: #2563eb; background: #eff6ff; }
+.fsp-copies { display: flex; flex-direction: column; gap: 3px; }
+.fsp-cp { font-weight: 400 !important; color: inherit !important; margin: 0 !important; display: flex !important; gap: 6px; align-items: center; font-size: 12px !important; }
+.fsp-hist { margin-top: 12px; font-size: 11px; color: var(--text-muted, #64748b); background: var(--bg-light-gray, #f8fafc); border-radius: 7px; padding: 6px 8px; }
+.fsp-acts { display: flex; flex-direction: column; gap: 6px; margin-top: 12px; }
+.fsp-acts .btn { width: 100%; }
+.fsp-prev { position: relative; background: #eef1f6; border-radius: 10px; overflow: hidden; }
+.fsp-prev iframe { width: 100%; height: 72vh; border: 0; background: #fff; }
+.fsp-loading { position: absolute; top: 10px; right: 12px; font-size: 11px; color: #64748b; background: #fff; border-radius: 6px; padding: 2px 8px; }
+.fsp-hide { display: none !important; }
+@media (max-width: 767px) { .fsp-dlg { grid-template-columns: minmax(0, 1fr); } .fsp-prev iframe { height: 60vh; } }

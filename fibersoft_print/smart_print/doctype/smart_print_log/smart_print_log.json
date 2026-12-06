@@ -1,0 +1,99 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-12-06 13:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "reference_doctype",
+  "reference_name",
+  "template",
+  "cb1",
+  "action",
+  "copies",
+  "user"
+ ],
+ "fields": [
+  {
+   "fieldname": "reference_doctype",
+   "fieldtype": "Link",
+   "idx": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Reference Doctype",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "reference_name",
+   "fieldtype": "Dynamic Link",
+   "idx": 2,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Reference Name",
+   "options": "reference_doctype"
+  },
+  {
+   "fieldname": "template",
+   "fieldtype": "Link",
+   "idx": 3,
+   "in_list_view": 1,
+   "label": "Template",
+   "options": "Smart Print Template"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 4
+  },
+  {
+   "fieldname": "action",
+   "fieldtype": "Select",
+   "idx": 5,
+   "in_list_view": 1,
+   "label": "Action",
+   "options": "Print\nPDF\nBulk PDF\nEmail"
+  },
+  {
+   "fieldname": "copies",
+   "fieldtype": "Int",
+   "idx": 6,
+   "label": "Copies"
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "idx": 7,
+   "in_standard_filter": 1,
+   "label": "User",
+   "options": "User"
+  }
+ ],
+ "in_create": 1,
+ "links": [],
+ "modified": "2026-12-06 13:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Smart Print",
+ "name": "Smart Print Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "export": 0,
+   "print": 1,
+   "read": 1,
+   "report": 0,
+   "role": "System Manager"
+  },
+  {
+   "export": 0,
+   "print": 1,
+   "read": 1,
+   "report": 0,
+   "role": "Print Designer"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

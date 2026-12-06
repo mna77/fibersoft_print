@@ -1,0 +1,341 @@
+{
+ "actions": [],
+ "autoname": "field:template_name",
+ "creation": "2026-12-06 13:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "template_name",
+  "document_type",
+  "enabled",
+  "is_default",
+  "cb1",
+  "style",
+  "sample_doc",
+  "description",
+  "s_page",
+  "paper_size",
+  "orientation",
+  "page_width",
+  "page_height",
+  "cb2",
+  "margin_top",
+  "margin_bottom",
+  "margin_left",
+  "margin_right",
+  "s_print",
+  "copies",
+  "watermark_mode",
+  "watermark_text",
+  "cb3",
+  "show_page_numbers",
+  "footer_text",
+  "reprint_label",
+  "sync_print_format",
+  "print_format",
+  "s_rules",
+  "rule_field",
+  "rule_value",
+  "priority",
+  "s_layout",
+  "layout_json",
+  "theme_json",
+  "print_count"
+ ],
+ "fields": [
+  {
+   "fieldname": "template_name",
+   "fieldtype": "Data",
+   "idx": 1,
+   "in_list_view": 1,
+   "label": "Template Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "document_type",
+   "fieldtype": "Link",
+   "idx": 2,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Document Type",
+   "options": "DocType",
+   "reqd": 1
+  },
+  {
+   "default": "1",
+   "fieldname": "enabled",
+   "fieldtype": "Check",
+   "idx": 3,
+   "in_list_view": 1,
+   "label": "Enabled"
+  },
+  {
+   "fieldname": "is_default",
+   "fieldtype": "Check",
+   "idx": 4,
+   "in_list_view": 1,
+   "label": "Default for this document type"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 5
+  },
+  {
+   "default": "Classic",
+   "fieldname": "style",
+   "fieldtype": "Select",
+   "idx": 6,
+   "label": "Style",
+   "options": "Classic\nModern\nMinimal\nCompact\nThermal\nCustom"
+  },
+  {
+   "fieldname": "sample_doc",
+   "fieldtype": "Data",
+   "idx": 7,
+   "label": "Sample Document"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "idx": 8,
+   "label": "Description"
+  },
+  {
+   "fieldname": "s_page",
+   "fieldtype": "Section Break",
+   "idx": 9,
+   "label": "Page"
+  },
+  {
+   "default": "A4",
+   "fieldname": "paper_size",
+   "fieldtype": "Select",
+   "idx": 10,
+   "label": "Paper Size",
+   "options": "A4\nA5\nA3\nLetter\nLegal\nThermal 80mm\nThermal 58mm\nCustom"
+  },
+  {
+   "default": "Portrait",
+   "fieldname": "orientation",
+   "fieldtype": "Select",
+   "idx": 11,
+   "label": "Orientation",
+   "options": "Portrait\nLandscape"
+  },
+  {
+   "depends_on": "eval:doc.paper_size=='Custom'",
+   "fieldname": "page_width",
+   "fieldtype": "Float",
+   "idx": 12,
+   "label": "Custom Width (mm)"
+  },
+  {
+   "depends_on": "eval:doc.paper_size=='Custom'",
+   "fieldname": "page_height",
+   "fieldtype": "Float",
+   "idx": 13,
+   "label": "Custom Height (mm)"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break",
+   "idx": 14
+  },
+  {
+   "default": "10",
+   "fieldname": "margin_top",
+   "fieldtype": "Float",
+   "idx": 15,
+   "label": "Margin Top (mm)"
+  },
+  {
+   "default": "12",
+   "fieldname": "margin_bottom",
+   "fieldtype": "Float",
+   "idx": 16,
+   "label": "Margin Bottom (mm)"
+  },
+  {
+   "default": "10",
+   "fieldname": "margin_left",
+   "fieldtype": "Float",
+   "idx": 17,
+   "label": "Margin Left (mm)"
+  },
+  {
+   "default": "10",
+   "fieldname": "margin_right",
+   "fieldtype": "Float",
+   "idx": 18,
+   "label": "Margin Right (mm)"
+  },
+  {
+   "fieldname": "s_print",
+   "fieldtype": "Section Break",
+   "idx": 19,
+   "label": "Print Options"
+  },
+  {
+   "description": "One per line, e.g. Original for Recipient / Duplicate for Transporter. Leave empty for a single copy.",
+   "fieldname": "copies",
+   "fieldtype": "Small Text",
+   "idx": 20,
+   "label": "Copy Labels"
+  },
+  {
+   "default": "Status",
+   "fieldname": "watermark_mode",
+   "fieldtype": "Select",
+   "idx": 21,
+   "label": "Watermark",
+   "options": "Status\nCustom\nNone"
+  },
+  {
+   "depends_on": "eval:doc.watermark_mode=='Custom'",
+   "fieldname": "watermark_text",
+   "fieldtype": "Data",
+   "idx": 22,
+   "label": "Watermark Text"
+  },
+  {
+   "fieldname": "cb3",
+   "fieldtype": "Column Break",
+   "idx": 23
+  },
+  {
+   "default": "1",
+   "fieldname": "show_page_numbers",
+   "fieldtype": "Check",
+   "idx": 24,
+   "label": "Show Page Numbers"
+  },
+  {
+   "fieldname": "footer_text",
+   "fieldtype": "Small Text",
+   "idx": 25,
+   "label": "Page Footer Text"
+  },
+  {
+   "default": "0",
+   "fieldname": "reprint_label",
+   "fieldtype": "Check",
+   "idx": 26,
+   "label": "Show DUPLICATE on reprints"
+  },
+  {
+   "default": "1",
+   "fieldname": "sync_print_format",
+   "fieldtype": "Check",
+   "idx": 27,
+   "label": "Use in standard print menu, email and PDF"
+  },
+  {
+   "fieldname": "print_format",
+   "fieldtype": "Link",
+   "idx": 28,
+   "label": "Print Format",
+   "options": "Print Format",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "s_rules",
+   "fieldtype": "Section Break",
+   "idx": 29,
+   "label": "Apply When"
+  },
+  {
+   "description": "Optional: use this template only when the field matches (e.g. company)",
+   "fieldname": "rule_field",
+   "fieldtype": "Data",
+   "idx": 30,
+   "label": "Field"
+  },
+  {
+   "fieldname": "rule_value",
+   "fieldtype": "Data",
+   "idx": 31,
+   "label": "Equals"
+  },
+  {
+   "default": "0",
+   "fieldname": "priority",
+   "fieldtype": "Int",
+   "idx": 32,
+   "label": "Priority"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "s_layout",
+   "fieldtype": "Section Break",
+   "idx": 33,
+   "label": "Layout"
+  },
+  {
+   "fieldname": "layout_json",
+   "fieldtype": "Code",
+   "idx": 34,
+   "label": "Layout",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "theme_json",
+   "fieldtype": "Code",
+   "idx": 35,
+   "label": "Theme",
+   "options": "JSON"
+  },
+  {
+   "fieldname": "print_count",
+   "fieldtype": "Int",
+   "idx": 36,
+   "label": "Print Count",
+   "read_only": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-12-06 13:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Smart Print",
+ "name": "Smart Print Template",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Print Designer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "export": 0,
+   "print": 1,
+   "read": 1,
+   "report": 0,
+   "role": "All"
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "template_name",
+ "track_changes": 1
+}

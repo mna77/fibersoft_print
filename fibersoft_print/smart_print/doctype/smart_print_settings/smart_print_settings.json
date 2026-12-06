@@ -1,0 +1,147 @@
+{
+ "actions": [],
+ "creation": "2026-12-06 13:00:00.000000",
+ "custom": 0,
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "form_button",
+  "list_bulk",
+  "track_prints",
+  "cb1",
+  "default_paper",
+  "default_style",
+  "s_wm",
+  "draft_text",
+  "cancelled_text",
+  "paid_text",
+  "cb2",
+  "duplicate_text",
+  "watermark_opacity"
+ ],
+ "fields": [
+  {
+   "default": "1",
+   "fieldname": "form_button",
+   "fieldtype": "Check",
+   "idx": 1,
+   "label": "Show Smart Print button on forms"
+  },
+  {
+   "default": "1",
+   "fieldname": "list_bulk",
+   "fieldtype": "Check",
+   "idx": 2,
+   "label": "Show bulk print in list views"
+  },
+  {
+   "default": "1",
+   "fieldname": "track_prints",
+   "fieldtype": "Check",
+   "idx": 3,
+   "label": "Keep a print log"
+  },
+  {
+   "fieldname": "cb1",
+   "fieldtype": "Column Break",
+   "idx": 4
+  },
+  {
+   "default": "A4",
+   "fieldname": "default_paper",
+   "fieldtype": "Select",
+   "idx": 5,
+   "label": "Default Paper",
+   "options": "A4\nA5\nA3\nLetter\nLegal\nThermal 80mm\nThermal 58mm\nCustom"
+  },
+  {
+   "default": "Modern",
+   "fieldname": "default_style",
+   "fieldtype": "Select",
+   "idx": 6,
+   "label": "Default Style",
+   "options": "Classic\nModern\nMinimal\nCompact"
+  },
+  {
+   "fieldname": "s_wm",
+   "fieldtype": "Section Break",
+   "idx": 7,
+   "label": "Watermarks"
+  },
+  {
+   "default": "DRAFT",
+   "fieldname": "draft_text",
+   "fieldtype": "Data",
+   "idx": 8,
+   "label": "Draft Text"
+  },
+  {
+   "default": "CANCELLED",
+   "fieldname": "cancelled_text",
+   "fieldtype": "Data",
+   "idx": 9,
+   "label": "Cancelled Text"
+  },
+  {
+   "default": "PAID",
+   "fieldname": "paid_text",
+   "fieldtype": "Data",
+   "idx": 10,
+   "label": "Paid Text"
+  },
+  {
+   "fieldname": "cb2",
+   "fieldtype": "Column Break",
+   "idx": 11
+  },
+  {
+   "default": "DUPLICATE",
+   "fieldname": "duplicate_text",
+   "fieldtype": "Data",
+   "idx": 12,
+   "label": "Duplicate Text"
+  },
+  {
+   "default": "8",
+   "fieldname": "watermark_opacity",
+   "fieldtype": "Percent",
+   "idx": 13,
+   "label": "Watermark Opacity"
+  }
+ ],
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-06 13:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Smart Print",
+ "name": "Smart Print Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Print Designer",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
